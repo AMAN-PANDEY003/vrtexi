@@ -2,33 +2,29 @@
 
 I'm an MCA student specializing in Artificial Intelligence & Machine Learning.
 
-I'm currently building my foundations in **Python, problem solving, data structures, databases, and web development** while working on practical projects.
+I'm currently building my foundations in **Python, problem solving, data structures, databases, and Machine learning** while working on practical projects.
 
 ### 🛠️ Currently Working With
 
 * Python
-* JavaScript
-* HTML & CSS
-* React
+* Numpy / Pandas
 * SQL / DBMS
-* Firebase
+* Matplotlib / Seaborn
 * Git & GitHub
 
 ### 🚀 Projects
 
 * Anime Recommendation Website
-* Google Keep Clone
-* VOLT-FRUITS Discord Bot
+* Zomato Restaurant Eda
 
 ### 🌱 Currently Learning
 
-* Python & Data Structures
-* Object-Oriented Programming
-* NumPy & Pandas
-* AI/ML fundamentals
+* Data Structures
+* Machine Learning Algorithms 
+* AI fundamentals
 * Data Analytics
 
-I'm interested in building useful software, understanding how things work under the hood, and continuously improving my programming fundamentals.
+I'm interested in building useful Models, understanding how things work under the hood, and continuously improving my programming fundamentals.
 
 
 
